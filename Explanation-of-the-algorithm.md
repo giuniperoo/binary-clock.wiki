@@ -79,7 +79,7 @@ The `checkBlock` function contains two variables of particular interest:
 
 # Time Complexity
 
-The `checkBlock` function assumes a block is inactive, and returns as soon as a check evaluates to true.  Therefore, best case scenarios run in linear time, such as for column 1, or when the value of column 2 is 2, the value of column 3 is 4, the value of column 4 is 8, and so on.  Worst case examples are when the input column index is a high value, and the block is found to be inactive.  For example, when column 6 is evaluated for numbers 0 - 31, the function performs 32 checks before returning false.  Worst case complexity is therefore quadratic ( _O(n^2)_ ).
+The `checkBlock` function assumes a block is inactive, and returns as soon as a check evaluates to true.  Therefore, best case scenarios run in linear time, such as for column 1 (where only a single check is always performed), or when the value of column 2 is 2, the value of column 3 is 4, the value of column 4 is 8, and so on.  Worst case examples are when the input column index is a high value, and the block is found to be inactive.  For example, when column 6 is evaluated for numbers 0 - 31, the function performs 32 checks before returning false.  Worst case complexity is therefore quadratic ( _O(n^2)_ ).
 
 # Performance
 
