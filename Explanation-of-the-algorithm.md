@@ -14,14 +14,12 @@ The algorithm central to the Binary Clock’s display is encapsulated in the `ch
     function checkBlock(unit, column) {
 
       var exp = Math.pow(2, column),
-          inc = exp,
-          i;
+          inc;
 
-      for (i = exp; i > 0; i -= 1) {
-        if (BINARYCLOCK.getCurrentTime(unit) % (exp * 2) === inc) {
+      for (inc = 0; inc < exp; inc += 1) {
+        if ( BINARYCLOCK.getCurrentTime(unit) % (exp * 2) === (inc + exp) ) {
           return true;
         }
-        inc += 1;
       }
 
       return false;
