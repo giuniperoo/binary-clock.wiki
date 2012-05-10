@@ -69,7 +69,7 @@ A pattern emerges, showing the frequency at which blocks “switch” on and off
 
     columns 6:  (you get the idea)
 
-The `checkBlock` function contains two variables of particular interest:
+The `checkBlock` function contains two variables:
 
 * `exp` (exponent): represents the column value, i.e. 1, 2, 4, 8, etc.  Each time the function is called, it must perform up to `exp` checks on the current time value.  For example looking at the above equations, up to 2 checks must be performed for column 2, up to 4 checks must be performed for column 3, up to 8 checks must be performed for column 4, and so on.
 
