@@ -81,7 +81,7 @@ The `checkBlock` function assumes a block is inactive, and returns as soon as a 
 
 # Performance
 
-Strictly speaking, the `checkBlock` function is not called for each block every second.  This would suggest 6 * 3 = 18 calls per second, however this is not the case.  The minute value only updates when the second value is 0;  likewise the hour value only updates when the minute value is 0.  Therefore, the frequency is reduced to normally 6 calls per second.  When the minute value has a chance to update, `checkBlock` is called 12 times, and when the hour value has a chance to update (once every 3,600 seconds), the function is called 18 times.
+The `checkBlock` function is not called for each block every second.  This would suggest 6 * 3 = 18 calls per second, which would seem rather wasteful considering how infrequently some of the blocks change.  The minute value only updates when the second value is 0;  likewise the hour value only updates when the minute value is 0.  Therefore, the frequency is reduced to normally 6 calls per second.  When the minute value has a chance to update, `checkBlock` is called 12 times, and when the hour value has a chance to update (once every 3,600 seconds), the function is called 18 times.
 
     // iterate through second blocks
     for (column = 5; column >= 0; column -= 1) {
