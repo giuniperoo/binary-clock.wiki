@@ -6,18 +6,18 @@ The algorithm central to the Binary Clock’s display is encapsulated in the `ch
      * a block should be activated (i.e. filled in) based
      * on its position.
      *
-     * @param unit       Accepts 'h', 'm', or 's'.
-     * @param column     The column index.
-     * @returns Boolean  Returns true if the block should
-     *                   be activated, false otherwise.
+     * @param timeReading  The reading for hours, minutes or seconds.
+     * @param column       The column index.
+     * @returns Boolean    Returns true if the block should
+     *                     be activated, false otherwise.
      */
-    function checkBlock(unit, column) {
+    function checkBlock(timeReading, column) {
 
       var exp = Math.pow(2, column),
           inc;
 
       for (inc = 0; inc < exp; inc += 1) {
-        if ( BINARYCLOCK.getCurrentTime(unit) % (exp * 2) === (inc + exp) ) {
+        if ( timeReading % (exp * 2) === (inc + exp) ) {
           return true;
         }
       }
