@@ -87,13 +87,19 @@ The `checkBlock` function is not called for each block every second.  This would
     for (column = 5; column >= 0; column -= 1) {
       updateBlock(2, column);
     }
+
     // iterate through minute blocks if reading for seconds is 0
-    if (seconds === 0) {
+    if (BINARYCLOCK.seconds === 0) {
+      // update minute reading
+      BINARYCLOCK.minutes = BINARYCLOCK.getCurrentTime('m');
       for (column = 5; column >= 0; column -= 1) {
         updateBlock(1, column);
       }
+
       // iterate through hour blocks if reading for minutes is 0
-      if (minutes === 0) {
+      if (BINARYCLOCK.minutes === 0) {
+        // update hour reading
+        BINARYCLOCK.hours = BINARYCLOCK.getCurrentTime('h');
         for (column = 5; column >= 0; column -= 1) {
           updateBlock(0, column);
         }
