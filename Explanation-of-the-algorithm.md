@@ -88,7 +88,7 @@ The `checkBlock` function is not called for each block every second.  This would
       updateBlock(2, column);
     }
 
-    // iterate through minute blocks if reading for seconds is 0
+    // iterate through minute blocks if seconds reading is 0
     if (BINARYCLOCK.seconds === 0) {
       // update minute reading
       BINARYCLOCK.minutes = BINARYCLOCK.getCurrentTime('m');
@@ -96,7 +96,7 @@ The `checkBlock` function is not called for each block every second.  This would
         updateBlock(1, column);
       }
 
-      // iterate through hour blocks if reading for minutes is 0
+      // iterate through hour blocks if minutes reading is 0
       if (BINARYCLOCK.minutes === 0) {
         // update hour reading
         BINARYCLOCK.hours = BINARYCLOCK.getCurrentTime('h');
