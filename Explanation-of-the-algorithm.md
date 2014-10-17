@@ -27,7 +27,7 @@ The algorithm central to the Binary Clock’s display is encapsulated in the `ch
 
 The above function can be best understood by examining the following image, which shows how blocks display per column (horizontal layout assumed) over a sequence of intervals.
 
-![Diagram of block sequence](https://github.com/downloads/tgiunipero/binary-clock/binaryClockSequence.png)
+![Diagram of block sequence](https://cloud.github.com/downloads/tgiunipero/binary-clock/binaryClockSequence.png)
 
 A pattern emerges, showing the frequency at which blocks “switch” on and off.  Equations can then be prepared per column:
 
