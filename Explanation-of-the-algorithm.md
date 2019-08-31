@@ -27,7 +27,7 @@ The algorithm central to the Binary Clock’s display is encapsulated in the `ch
 
 The above function can be best understood by examining the following image, which shows how blocks display per column (horizontal layout assumed) over a sequence of intervals.
 
-![Diagram of block sequence](https://cloud.github.com/downloads/tgiunipero/binary-clock/binaryClockSequence.png)
+![Diagram of block sequence](https://github.s3.amazonaws.com/downloads/giuniperoo/binary-clock/binaryClockSequence.png)
 
 A pattern emerges, showing the frequency at which blocks “switch” on and off.  Equations can then be prepared per column:
 
@@ -67,7 +67,7 @@ A pattern emerges, showing the frequency at which blocks “switch” on and off
                n % 32 = 30  OR
                n % 32 = 31
 
-    columns 6:  (you get the idea)
+    column 6:  ...
 
 The `checkBlock` function contains two variables:
 
